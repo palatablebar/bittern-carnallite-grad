@@ -1,0 +1,18 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bittern-carnallite-grad"
+version = "0.1.0"
+description = "Deterministic micro-batch gradient accumulation and numerical alignment for solar bittern carnallite crystallization ponds"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+bittern-carnallite-grad = "bittern_carnallite_grad.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

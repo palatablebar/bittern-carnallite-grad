@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports:
+      - "18573:8000"
+    environment:
+      PYTHONPATH: /app/src
+      PYTHONUNBUFFERED: "1"
+      BITTERN_DB_PATH: /tmp/bittern_pond_ledger.sqlite3
+    restart: unless-stopped

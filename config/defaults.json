@@ -1,0 +1,14 @@
+{
+  "shard_count": 4,
+  "trim_fraction": 0.1,
+  "variance_floor": 1e-12,
+  "decimal_precision": 30,
+  "base_learning_rate": 0.08,
+  "seasonal_decay": 0.05,
+  "proximal_l2": 0.02,
+  "max_grad_norm": 2.5,
+  "drift_threshold": 0.45,
+  "quarantine_z_threshold": 3.25,
+  "logit_temperature": 1.0,
+  "default_db_path": ":memory:"
+}
